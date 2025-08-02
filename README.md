@@ -66,7 +66,7 @@ This project implements a **multi-tier architecture** deployed on Kubernetes:
 ## API Endpoint
 
 Once deployed, the API is accessible via:
-http://34.63.114.200/data, this was in my case
+http://34.63.114.200/data (IP will vary for different deployments)
 
 ## Deployment Steps
 
