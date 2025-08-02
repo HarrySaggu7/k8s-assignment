@@ -1,0 +1,5 @@
+# Use official PostgreSQL 14 image
+FROM postgres:14
+
+# Copy initialization script
+COPY init.sql /docker-entrypoint-initdb.d/
